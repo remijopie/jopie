@@ -131,7 +131,7 @@ const ModelStatus = ({ jobId, onComplete, onError }) => {
   };
 
   const getFileIcon = (format) => {
-    return <File3D className="h-4 w-4" />;
+    return <FileText className="h-4 w-4" />;
   };
 
   const formatFileSize = (bytes) => {
