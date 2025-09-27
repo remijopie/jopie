@@ -154,7 +154,7 @@ const GenerationHistory = ({ onViewDetails }) => {
       <CardContent>
         {generations.length === 0 ? (
           <div className="text-center py-8">
-            <File3D className="h-12 w-12 text-gray-400 mx-auto mb-4" />
+            <FileText className="h-12 w-12 text-gray-400 mx-auto mb-4" />
             <p className="text-gray-500">No 3D models generated yet</p>
             <p className="text-sm text-gray-400 mt-2">
               Upload a house photo to create your first 3D model
