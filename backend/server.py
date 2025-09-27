@@ -39,6 +39,26 @@ class StatusCheck(BaseModel):
 class StatusCheckCreate(BaseModel):
     client_name: str
 
+class ModelGenerationRequest(BaseModel):
+    model_name: Optional[str] = None
+    scale_factor: Optional[float] = 10.0
+
+class ModelGenerationStatus(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    filename: str
+    model_name: str
+    status: str  # pending, processing, completed, failed
+    progress: int = 0  # 0-100
+    created_at: datetime = Field(default_factory=datetime.utcnow)
+    completed_at: Optional[datetime] = None
+    error_message: Optional[str] = None
+    output_files: List[dict] = Field(default_factory=list)
+
+class ModelGenerationResponse(BaseModel):
+    id: str
+    status: str
+    message: str
+
 # Add your routes to the router instead of directly to app
 @api_router.get("/")
 async def root():
