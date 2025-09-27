@@ -10,7 +10,7 @@ import {
   CheckCircle2, 
   XCircle, 
   Loader2, 
-  File3D,
+  FileText,
   RefreshCw 
 } from 'lucide-react';
 
