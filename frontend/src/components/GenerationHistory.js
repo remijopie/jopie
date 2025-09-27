@@ -11,7 +11,7 @@ import {
   CheckCircle2, 
   XCircle, 
   Loader2,
-  File3D,
+  FileText,
   Image
 } from 'lucide-react';
 
